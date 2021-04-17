@@ -8,10 +8,11 @@ xhr.onreadystatechange = function() {
             //gonna do it. We are splitting the recieved info by
             // %%  - all the rows and %^% -- panel number
             var results = this.responseText.toString().split("%^%");
-            var ids = ['name', 'role', 'email'];
+            var ids = ['name', 'role', 'email', 'starid'];
             document.getElementById(ids[0]).innerHTML = results[1] + " " + results[2];
             document.getElementById(ids[1]).innerHTML = results[3];
             document.getElementById(ids[2]).innerHTML = results[4];
+            document.getElementById(ids[3]).innerHTML = results[0];
         }
 
     }
